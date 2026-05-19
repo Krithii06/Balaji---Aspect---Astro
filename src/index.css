@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Noto+Sans+Tamil:wght@400;600;700&display=swap');
+:root {
+  --gold:#C9A84C;--gold-light:#E8CC7A;--gold-dark:#8B6914;
+  --deep:#0D0A1A;--deep2:#140F2A;--surface:#1A1432;--surface2:#221B42;--surface3:#2A2250;
+  --accent:#7B3FA0;--crimson:#8B1A3A;
+  --text:#EDE8D8;--text2:#BDB49A;--text3:#8A8070;
+  --border:rgba(201,168,76,0.2);--glow:rgba(201,168,76,0.1);
+  --green:#4CAF76;--red:#CF4A4A;--blue:#4A9FD4;--orange:#E8A020;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--text);font-family:'Cormorant Garamond',serif;min-height:100vh;
+  background-image:radial-gradient(ellipse at 20% 20%,rgba(123,63,160,0.07) 0%,transparent 50%),
+  radial-gradient(ellipse at 80% 80%,rgba(139,26,58,0.05) 0%,transparent 50%)}
+h1,h2,h3,h4{font-family:'Cinzel',serif}
+.tamil{font-family:'Noto Sans Tamil',sans-serif}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--deep2)}::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%,100%{box-shadow:0 0 15px rgba(201,168,76,0.1)}50%{box-shadow:0 0 30px rgba(201,168,76,0.3)}}
+.fade-in{animation:fadeIn 0.4s ease forwards}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:20px}
+.card-sm{background:var(--surface2);border:1px solid var(--border);border-radius:4px;padding:12px}
+select,input{background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:8px 12px;
+  font-family:'Cormorant Garamond',serif;font-size:0.95rem;border-radius:3px;outline:none;width:100%;transition:border-color 0.2s}
+select:focus,input:focus{border-color:var(--gold)}
+select option{background:var(--surface2)}
+label{display:block;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:5px;font-family:'Cinzel',serif}
+.btn-gold{background:linear-gradient(135deg,var(--gold-dark),var(--gold),var(--gold-dark));color:var(--deep);border:none;
+  padding:11px 26px;font-family:'Cinzel',serif;font-size:0.82rem;font-weight:700;letter-spacing:0.1em;
+  cursor:pointer;border-radius:3px;transition:all 0.25s;text-transform:uppercase}
+.btn-gold:hover{background:linear-gradient(135deg,var(--gold),var(--gold-light),var(--gold));transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,168,76,0.35)}
+.btn-sm{background:var(--surface3);color:var(--gold);border:1px solid var(--border);padding:5px 14px;
+  font-family:'Cinzel',serif;font-size:0.72rem;cursor:pointer;border-radius:3px;transition:all 0.2s;letter-spacing:0.08em}
+.btn-sm:hover{background:var(--glow);border-color:var(--gold)}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px 0}
+.star{color:var(--gold);font-size:0.9rem}
+.star.empty{color:var(--surface3)}
+.badge{display:inline-block;padding:2px 9px;border-radius:10px;font-size:0.72rem;font-family:'Cinzel',serif;font-weight:600;letter-spacing:0.04em}
+.badge-gold{background:rgba(201,168,76,0.15);color:var(--gold);border:1px solid rgba(201,168,76,0.3)}
+.badge-green{background:rgba(76,175,118,0.15);color:var(--green);border:1px solid rgba(76,175,118,0.3)}
+.badge-red{background:rgba(207,74,74,0.15);color:var(--red);border:1px solid rgba(207,74,74,0.3)}
+.badge-blue{background:rgba(74,159,212,0.15);color:var(--blue);border:1px solid rgba(74,159,212,0.3)}
+.badge-purple{background:rgba(128,64,160,0.15);color:#9D6FE0;border:1px solid rgba(128,64,160,0.3)}
+.badge-orange{background:rgba(232,160,32,0.15);color:var(--orange);border:1px solid rgba(232,160,32,0.3)}
+.result-block{padding:12px 16px;border-radius:0 4px 4px 0;margin-bottom:8px;font-size:0.9rem;line-height:1.65}
+.result-pos{border-left:3px solid var(--green);background:rgba(76,175,118,0.05)}
+.result-neg{border-left:3px solid var(--red);background:rgba(207,74,74,0.05)}
+.result-neu{border-left:3px solid var(--gold);background:rgba(201,168,76,0.04)}
+.result-info{border-left:3px solid var(--blue);background:rgba(74,159,212,0.04)}
+section-title{font-family:'Cinzel',serif;color:var(--gold);font-size:0.85rem;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px;display:block}
+@media(max-width:768px){.card{padding:14px}.btn-gold{padding:10px 20px;font-size:0.78rem}}
